@@ -1,6 +1,6 @@
-# 🚀 Cognizant Digital Nurture 5.0 — Upskilling Solutions
+# 🚀  Digital Nurture 5.0 — Upskilling Solutions
 
-This repository contains my solutions and implementations for the **Cognizant Digital Nurture (DN) 5.0 Upskilling Program**, covering:
+This repository contains my solutions and implementations for the **Digital Nurture (DN) 5.0 Upskilling Program**, covering:
 
 * ANSI SQL (MySQL)
 * Python 3 Programming
